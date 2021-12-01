@@ -17,7 +17,7 @@ The default.json file contains the English text that is shown in the UI. To add 
 | es.json | Spanish |
 | tr.json | Turkish |
 
-Read this page to get the complete info on [SMAPI translations](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation).
+Optionally read this page to get the complete info on [SMAPI translations](https://stardewvalleywiki.com/Modding:Modder_Guide/APIs/Translation).
 
 # Translating CustomReminders
 1. Open your text editor of choice (like notepad, etc)
