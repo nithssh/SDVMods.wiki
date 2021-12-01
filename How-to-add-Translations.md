@@ -27,5 +27,5 @@ Read this page to get the complete info on [SMAPI translations](https://stardewv
    (`C:\Program Files (x86)\Steam\steamapps\common\Stardew Valley\Mods\CustomReminders\i18n` by default).
 5. if you've saved the file with the right name/extension in the right folder, you must be able to see the translations in effect when you play the game next time. You can now proceed to send the translations my way so I can release it.
 
-DM me the json file you've created in Discord at Dem1se#7990 or create a Github PR (complicated), and your file is ready to be shipped with the next update! You'll be credited in the file, description and the changelog. 
+DM me the json file you've created in Discord at Dem1se#7990 or create a Github PR (complicated for non-programmers), and your file is ready to be shipped with the next update! You'll be credited in the file, description and the changelog. 
 Thanks :D
